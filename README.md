@@ -6,11 +6,15 @@
 
 ## 다운로드
 
-오른쪽 **Releases**에서 최신 버전의 `BangView-Setup.zip`을 받으세요.
+오른쪽 **Releases**에서 최신 버전을 받으세요.
 
-- 지원: Windows 10 / 11 (64비트)
-- 내려받은 `BangView-Setup.zip`의 압축을 풀고 안의 `BangView-Setup.exe`를 실행해 설치합니다.
-- 코드 서명이 없어서 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. **[추가 정보] → [실행]**을 누르세요.
+| 운영체제 | 파일 |
+|---|---|
+| Windows 10 / 11 (64비트) | `BangView-Setup.exe` |
+| macOS (Apple 실리콘) | `BangView.dmg` |
+
+- 코드 서명이 없어서 Windows에서 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. **[추가 정보] → [실행]**을 누르세요.
+- Apple 공증을 받지 않아 macOS에서 처음 실행하면 "BangView을(를) 열 수 없음" 창이 뜹니다. **[완료]**를 누른 뒤(휴지통으로 이동하지 마세요) **시스템 설정 → 개인정보 보호 및 보안** 아래쪽의 **[그래도 열기]**를 누르고 암호를 입력하세요. 한 번만 하면 됩니다. 버튼이 보이지 않으면 터미널에서 `xattr -cr /Applications/BangView.app`을 실행하세요. Intel 맥은 지원하지 않습니다.
 
 ## 주요 기능
 
