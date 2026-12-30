@@ -43,12 +43,13 @@
 |---|---|---|---|
 | `↑` `←` | 이전 이미지 | `↓` `→` | 다음 이미지 |
 | `[` `]` | 축소 / 확대 | `1` ~ `9` | 1배 ~ 9배 |
-| `0` | 화면(창)에 맞춤 | `Ctrl`+휠 | 축소 / 확대 |
+| `Home` / `End` | 첫 / 마지막 이미지 | `F` / `F11` | 전체 화면 |
+| `0` | 지금 그림만 화면(창)에 맞춤 | `Ctrl`+휠 | 축소 / 확대 |
 | `Space`+방향키 | 스크롤 | `W` | 창 크기 모드 전환 |
 | `Enter` | 이미지 목록 | `Ctrl`+`E` | 편집 프로그램에서 열기 |
 | `Ctrl`+`C` | 클립보드에 복사 | `Ctrl`+`Shift`+`S` | 다른 형식으로 저장 |
 | `Ctrl`+`O` | 파일 열기 | `Ctrl`+`,` | 설정 |
-| `Esc` | 종료 | 우클릭 | 메뉴 |
+| `Esc` | 종료 (전체 화면이면 끄기) | 우클릭 | 메뉴 |
 
 ## 라이선스
 
@@ -61,6 +62,7 @@ BangView는 개인·가정·기업·학교 등 어디서든 무료로 사용할 
 - **Chromium** — BSD 계열 라이선스 (설치 폴더의 LICENSES.chromium.html)
 - **ag-psd** (PSD) — MIT License (https://github.com/Agamnentzar/ag-psd)
 - **PDF.js** (AI) — Apache License 2.0 (https://github.com/mozilla/pdf.js)
+- **Material Symbols** 아이콘 (Google) — Apache License 2.0 (https://github.com/google/material-design-icons)
 - **UTIF.js** (TIFF) — MIT License (https://github.com/photopea/UTIF.js)
 - **libheif-js** (HEIC, libheif·libde265 포함) — GNU LGPL v3 ([LGPL-3.0.txt](LGPL-3.0.txt))
   - 소스 코드: https://github.com/catdad-experiments/libheif-js

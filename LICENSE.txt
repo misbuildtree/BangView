@@ -1,5 +1,5 @@
 ﻿BangView 소프트웨어 사용권 계약 (프리웨어 라이선스)
-버전 0.9.2
+버전 2027.1.1
 Copyright (c) 2026 BangView. All rights reserved.
 
 BangView는 가정용·상업용 구분 없이 누구나 완전히 무료로 사용할 수 있는
@@ -50,6 +50,8 @@ BangView는 가정용·상업용 구분 없이 누구나 완전히 무료로 사
       https://github.com/Agamnentzar/ag-psd
   - PDF.js (AI 파일 렌더링) - Apache License 2.0
       https://github.com/mozilla/pdf.js
+  - Material Symbols 아이콘 (Google) - Apache License 2.0
+      https://github.com/google/material-design-icons
   - UTIF.js (TIFF 읽기) - MIT License
       https://github.com/photopea/UTIF.js
   - libheif-js (HEIC 읽기, libheif·libde265 포함)
